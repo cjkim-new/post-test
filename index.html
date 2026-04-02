@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>우편번호/주소 검색</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>우편번호/주소 검색</h1>
+      <p class="description">검색어를 입력하고 주소를 조회하세요.</p>
+
+      <section class="search-box">
+        <label for="keyword" class="visually-hidden">검색어</label>
+        <input
+          id="keyword"
+          type="text"
+          placeholder="예) 테헤란로, 세종대로, 강남구"
+          autocomplete="off"
+        />
+        <button id="searchBtn" type="button">검색</button>
+      </section>
+
+      <p id="status" class="status" aria-live="polite"></p>
+
+      <section class="result-wrap">
+        <table id="resultTable" class="result-table">
+          <thead>
+            <tr>
+              <th>우편번호</th>
+              <th>도로명주소</th>
+              <th>지번주소</th>
+            </tr>
+          </thead>
+          <tbody id="resultBody">
+            <tr>
+              <td colspan="3" class="empty-row">검색 결과가 없습니다.</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
